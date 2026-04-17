@@ -14,20 +14,6 @@ function projects_register_post_types()
 }
 add_action('init', 'projects_register_post_types');
 
-// Enregistrement du Post Type "Médias"
-function medias_register_post_types()
-{
-  $args = [
-    'public'             => true,
-    'label'              => 'Médias',
-    'show_in_rest'       => true,
-    'supports'           => ['title', 'thumbnail'],
-    'menu_icon'          => 'dashicons-admin-media',
-  ];
-  register_post_type('media', $args);
-}
-add_action('init', 'medias_register_post_types');
-
 // Enregistrement de la taxonomie "Catégorie"
 function projects_register_taxonomies()
 {

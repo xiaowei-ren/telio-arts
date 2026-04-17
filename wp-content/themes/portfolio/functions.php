@@ -24,5 +24,7 @@ function portfolio_scripts()
 add_action('wp_enqueue_scripts', 'portfolio_scripts');
 
 // Import des paramètres d'administration
-include_once "src/admin-options.php";
-include_once "src/post-types.php";
+include "src/admin-options.php";
+include "src/post-types.php";
+include "src/acf.php";
+include "src/api.php";
